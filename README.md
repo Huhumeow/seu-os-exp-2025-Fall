@@ -33,19 +33,19 @@ This repository contains my experimental reports and part of the source code for
 
 ```
 .
-├── code          # 部分源码
-│   ├── fs        # 第三个实验
-│   ├── sh				# 第二个实验
-│   └── utilities	# 第一个实验
-├── doc						# 在此目录下执行 make 即可编译，执行 make clean 清除临时文件
-│   ├── assets		# 模板需要，不建议删
-│   ├── chapters	# 实验报告正文
-│   ├── fonts			# 模板需要，不建议删
-│   ├── img				# 实验报告插图
+├── code                # 部分源码
+│   ├── fs              # 第三个实验
+│   ├── sh              # 第二个实验
+│   └── utilities       # 第一个实验
+├── doc                 # 在此目录下执行 make 即可编译，执行 make clean 清除临时文件
+│   ├── assets          # 模板需要，不建议删
+│   ├── chapters        # 实验报告正文
+│   ├── fonts           # 模板需要，不建议删
+│   ├── img             # 实验报告插图
 │   ├── main.tex	
 │   ├── makefile
-│   ├── ref				# 模板需要，不建议删
-│   └── temp.cls	# 模板
+│   ├── ref             # 模板需要，不建议删
+│   └── temp.cls        # 模板
 ├── LICENSE
 └── README.md
 ```
